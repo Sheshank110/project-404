@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body{
+        background-color: rgba(214, 225, 255);
+        background-image: url("images/pattern-background-desktop.svg");
+        display:flex;
+        justify-content:center;
+        align-items:center;    
+        height:100vh;
+        font-family: 'Red Hat Display', sans-serif;
+      }
+      .main-container{
+        display:flex;
+        justify-content:top;
+        align-items:center;
+        flex-direction:column;
+        background-color: white;
+        height:500px;
+        width:330px;
+        border-radius: 15px;
+      }
+      .text-container{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-direction:column;
+        text-align:center;
+        padding: 20px;
+        gap:10px;
+      }
+      .image{
+        width:100%;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+      }
+      h1{
+        font-weight: 900;
+        font-size: 20px;
+        color: hsl(223, 47%, 23%);
+        margin-bottom: 0;
+      }
+      .secondcontent{
+        color:rgba(123, 130, 144);
+        font-size:13px;
+        font-weight: 500;
+        line-height: 20px;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+      .plan-content{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        background-color: rgba(243, 244, 250, 0.5);
+        width:250px;
+        border-radius:10px;
+        padding: 20px;
+        font-weight: 700;
+        color: hsl(223, 47%, 23%);
+      }
+      .icon{
+        width:40px;
+      }
+      .plan-money{
+        display: flex;
+        gap: 15px;
+      }
+      .charges{
+        display:flex;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:5px;
+      }
+      strong{
+        font-size:13px;
+      }
+      span{
+        font-size:13px;
+        color:rgba(123, 130, 144);
+        font-weight: 500;
+      }
+      .Change{
+        color: hsl(245, 75%, 52%);
+        font-size:12px;
+        text-decoration: underline;
+      }
+       button{
+        background-color:rgba(56, 42, 225);
+        color:white;
+        border:none;
+        border-radius: 10px;
+        width:290px;
+        height:38px;
+        font-size:12px;
+        font-weight: 700;
+        box-shadow: 0 8px 16px 0 rgba(81, 76, 231, 0.507);
+      }
+      .cancelorder{
+        color:rgba(123, 130, 144);
+        font-size:12px;
+        font-weight: 750;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-container">
+      <img src="images/illustration-hero.svg" alt="" class="image">
+      <div class="text-container">
+        <h1>Order Summary</h1>
+        <p class="secondcontent">You can now listen to millions of 
+          songs, audiobooks, and podcasts on any device anywhere you like!</p>
+          <div class="plan-content">
+            <div class="plan-money">
+            <img src="images/icon-music.svg" alt="" class="icon">
+            <div class="charges">
+            <strong>Annual Plan</strong>
+            <span>$59.99/year</span>
+            
+            
+            </div>
+            </div>
+            <p class="Change">Change</p>
+          </div>
+          
+          <button class="button">
+            Proceed to payment
+          </button>
+          <p class="cancelorder">Cancel order</p>
+      </div>
+    </div>
+  </body>
+</html>
